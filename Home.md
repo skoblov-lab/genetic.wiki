@@ -1,3 +1,3 @@
-As the name might suggest, `genetic` is a package for evolutionary optimisation. Its main goal is to achieve simplicity without sacrificing flexibility. In this respect, the package is heavily inspired by the functional programming paradigm and tries to provide a rigorously types APIs so as to make all interfaces clean and explicit. 
+As the name might suggest, `genetic` is a package for evolutionary optimisation. Its main goal is to achieve simplicity without sacrificing flexibility. In this respect, the package is heavily inspired by the functional programming paradigm and tries to provide typed APIs so as to make all interfaces clean and explicit. 
 
 **Disclaimer**: the documentation covers versions >= 0.2. Older releases are not in any way compatible with  updated APIs. I prefer to pretend version 0.1.* have never existed.
