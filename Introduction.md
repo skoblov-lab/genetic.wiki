@@ -1,4 +1,4 @@
-**Note**: the documentation covers versions >= 0.2. Older releases are not in any way compatible with  updated APIs. I prefer to pretend version 0.1.* have never existed.
+**Note**: the documentation covers versions `>= 0.2`. Older releases are not in any way compatible with updated APIs, and I prefer to pretend they have never existed at all (I hope you haven't had the opportunity to use them).
 
 
 As the name might suggest, `genetic` is a package for evolutionary optimisation. In a nutshell, genetic algorithms (genalgs) are quite simple:
