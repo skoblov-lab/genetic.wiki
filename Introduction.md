@@ -1,5 +1,5 @@
 As the name might suggest, `genetic` is a package for evolutionary optimisation. In a nutshell, genetic algorithms (genalgs) are quite simple:
-![Genetic algorithms in a nutshell](https://github.com/skoblov-lab/genetic/blob/0.2.dev1/figures/genetic.pdf)
+![Genetic algorithms in a nutshell](https://github.com/skoblov-lab/genetic/blob/0.2.dev1/figures/genetic.png)
 
 1. start with a population of individuals, 
 2. select a subset of them for mating, 
